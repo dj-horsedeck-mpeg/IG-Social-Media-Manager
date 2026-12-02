@@ -1,0 +1,26 @@
+[
+  {
+    "when": "Setup",
+    "status": "today",
+    "kind": "Prep",
+    "title": "Copy .env.example to .env and add your API keys",
+    "detail": "Configure Meta Graph API, Cloudflare R2, Telegram Bot, and Gemini API key",
+    "ref": ".env.example"
+  },
+  {
+    "when": "Setup",
+    "status": "today",
+    "kind": "Prep",
+    "title": "Customize brand_voice.md and paste 5-10 real captions into style_examples.md",
+    "detail": "Tailors Gemini Flash few-shot voice for your primary brand",
+    "ref": "brands/brand_one/style_examples.md"
+  },
+  {
+    "when": "Setup",
+    "status": "upcoming",
+    "kind": "Prep",
+    "title": "Run setup_check.py and send your first test photo via Telegram or 1-inbox/",
+    "detail": "Defaults safely to vault (NFS); 2-row preview card arrives on Telegram",
+    "ref": "brands/brand_one/1-inbox"
+  }
+]

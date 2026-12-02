@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IG Agency · Brand Voice &amp; Rules</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 id="desk-title">Brand Voice &amp; Rules</h1>
+      <p class="sub" id="desk-sub"></p>
+      <nav class="tabs" aria-label="Dashboard pages">
+        <a href="index.html">Overview</a>
+        <a href="posts.html">Post Queue</a>
+        <a href="network.html">Sellers &amp; Collabs</a>
+        <a href="brand.html" aria-current="page">Brand Voice &amp; Rules</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="brand-switch" id="brand-switch" role="group" aria-label="Brand switcher"></div>
+      <div class="stamp" id="stamp"></div>
+    </div>
+  </header>
+
+  <div id="brand-docs" style="display:flex;flex-direction:column;gap:18px"></div>
+
+  <footer>Edit markdown files under <code>brands/&lt;brand&gt;/</code> and run <code>scripts/build_dashboard.py</code> to refresh.</footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

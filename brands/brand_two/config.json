@@ -1,0 +1,36 @@
+{
+  "brand": "brand_two",
+  "handle": "@yoursecondbrand",
+  "display_name": "Second Brand (Standby)",
+  "tagline": "Creative Studio & Curated Releases (Standby)",
+  "enabled": false,
+  "env_suffix": "BRAND2",
+  "post_id_prefix": "b2",
+  "telegram_tag": "#brand2",
+  "graph_api_version": "v27.0",
+  "active_phase": "standby",
+  "phases": [
+    "standby",
+    "phase_1_curation",
+    "phase_2_drops"
+  ],
+  "default_mode": "vault",
+  "timezone": "America/Chicago",
+  "posting_cadence": {
+    "posts_per_week": 3,
+    "preferred_days": [
+      "Tue",
+      "Thu",
+      "Sat"
+    ],
+    "preferred_times_local": [
+      "13:00",
+      "19:00"
+    ]
+  },
+  "hashtags": [
+    "#studioarchive",
+    "#creativeproduction",
+    "#limitedrun"
+  ]
+}

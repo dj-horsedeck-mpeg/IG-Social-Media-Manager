@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IG Agency · Post Queue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 id="desk-title">Post Queue</h1>
+      <p class="sub" id="desk-sub"></p>
+      <nav class="tabs" aria-label="Dashboard pages">
+        <a href="index.html">Overview</a>
+        <a href="posts.html" aria-current="page">Post Queue</a>
+        <a href="network.html">Sellers &amp; Collabs</a>
+        <a href="brand.html">Brand Voice &amp; Rules</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="brand-switch" id="brand-switch" role="group" aria-label="Brand switcher"></div>
+      <div class="stamp" id="stamp"></div>
+    </div>
+  </header>
+
+  <section aria-labelledby="h-queue">
+    <h2 id="h-queue">Visual Post Queue (512px Previews)</h2>
+    <div class="filters" id="status-filters" aria-label="Filter by status"></div>
+    <div class="filters" id="mode-filters" aria-label="Filter by mode"></div>
+    <div class="cards" id="posts-grid"></div>
+  </section>
+
+  <section aria-labelledby="h-perf">
+    <h2 id="h-perf">Published Performance Leaderboard (Saves &amp; Shares)</h2>
+    <div id="perf-table"></div>
+  </section>
+
+  <footer>Thumbnails loaded locally from <code>2-prepped/&lt;folder&gt;/_thumbs/</code> and <code>3-posted/&lt;folder&gt;/_thumbs/</code>.</footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

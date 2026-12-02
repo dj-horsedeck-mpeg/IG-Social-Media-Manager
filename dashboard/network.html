@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IG Agency · Sellers &amp; Collabs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 id="desk-title">Sellers &amp; Collabs</h1>
+      <p class="sub" id="desk-sub"></p>
+      <nav class="tabs" aria-label="Dashboard pages">
+        <a href="index.html">Overview</a>
+        <a href="posts.html">Post Queue</a>
+        <a href="network.html" aria-current="page">Sellers &amp; Collabs</a>
+        <a href="brand.html">Brand Voice &amp; Rules</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="brand-switch" id="brand-switch" role="group" aria-label="Brand switcher"></div>
+      <div class="stamp" id="stamp"></div>
+    </div>
+  </header>
+
+  <section aria-labelledby="h-net">
+    <h2 id="h-net">Seller Credit Tracker &amp; Phase 2 Collab Outreach</h2>
+    <div class="filters" id="network-filters"></div>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Handle</th>
+            <th>Category</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Posts Credited</th>
+            <th>Story Reposts</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody id="network-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>Source of truth: <code>sellers_directory.json</code>, <code>collabs_outreach.csv</code>, and credit totals from <code>pipeline.csv</code>.</footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+services:
+  ig-agent:
+    build: .
+    container_name: ig-agent-worker
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./brands:/app/brands
+      - ./_cache:/app/_cache
+      - ./credentials:/app/credentials:ro
+      - ./plan:/app/plan
+      - ./dashboard:/app/dashboard
+      - ./backups:/app/backups

@@ -1,0 +1,16 @@
+# Secrets & credentials
+.env
+credentials/*
+!credentials/README.txt
+IG_Agent_deploy.zip
+
+# Virtual environment & caches
+venv/
+_cache/
+backups/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Thumbs.db

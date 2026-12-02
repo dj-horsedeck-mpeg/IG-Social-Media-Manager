@@ -1,0 +1,33 @@
+{
+  "brand": "brand_one",
+  "featured_sellers": [
+    {
+      "handle": "maker_one",
+      "category": "featured_seller",
+      "credit_and_tag": true,
+      "notes": "Example maker \u2014 credit & tag when featuring their piece"
+    },
+    {
+      "handle": "maker_two",
+      "category": "featured_seller",
+      "credit_and_tag": true,
+      "notes": "Example maker \u2014 credit & tag when featuring their piece"
+    }
+  ],
+  "aesthetic_inspiration": [
+    {
+      "handle": "inspo_account",
+      "category": "aesthetic_inspiration",
+      "credit_and_tag": false,
+      "notes": "Inspiration only \u2014 do NOT auto-tag unless featuring their piece"
+    }
+  ],
+  "collab_artists": [
+    {
+      "handle": "collab_artist",
+      "category": "collab_artist",
+      "credit_and_tag": true,
+      "notes": "Example Phase 2 limited-run collab partner"
+    }
+  ]
+}

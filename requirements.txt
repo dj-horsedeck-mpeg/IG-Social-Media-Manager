@@ -1,0 +1,8 @@
+requests
+pillow
+pillow-heif
+boto3
+python-dotenv
+google-genai
+google-api-python-client
+google-auth

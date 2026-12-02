@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IG Agency · Overview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 id="desk-title">IG Agency</h1>
+      <p class="sub" id="desk-sub"></p>
+      <nav class="tabs" aria-label="Dashboard pages">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="posts.html">Post Queue</a>
+        <a href="network.html">Sellers &amp; Collabs</a>
+        <a href="brand.html">Brand Voice &amp; Rules</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <div class="brand-switch" id="brand-switch" role="group" aria-label="Brand switcher"></div>
+      <div class="stamp" id="stamp"></div>
+    </div>
+  </header>
+
+  <section aria-labelledby="h-health">
+    <h2 id="h-health">System Health</h2>
+    <div class="health-grid" id="health-grid"></div>
+  </section>
+
+  <section aria-labelledby="h-funnel">
+    <h2 id="h-funnel">Pipeline Funnel</h2>
+    <div class="funnel" id="funnel"></div>
+    <p class="more"><a href="posts.html">Open Visual Post Queue →</a></p>
+  </section>
+
+  <section aria-labelledby="h-deck">
+    <h2 id="h-deck">On Deck</h2>
+    <ul class="deck" id="deck"></ul>
+  </section>
+
+  <section aria-labelledby="h-top">
+    <h2 id="h-top">Top Published Posts (Saves + Shares)</h2>
+    <div id="top-posts"></div>
+  </section>
+
+  <footer>Source of truth: <code>brands/&lt;brand&gt;/pipeline.csv</code>, <code>collabs_outreach.csv</code>, and <code>plan/next-actions.json</code>. Rebuilt via <code>scripts/build_dashboard.py</code>.</footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

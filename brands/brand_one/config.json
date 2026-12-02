@@ -1,0 +1,38 @@
+{
+  "brand": "brand_one",
+  "handle": "@yourbrand",
+  "display_name": "Primary Brand",
+  "tagline": "Curated Product Archive & Rotation",
+  "enabled": true,
+  "env_suffix": "BRAND1",
+  "post_id_prefix": "b1",
+  "telegram_tag": "#brand1",
+  "graph_api_version": "v27.0",
+  "active_phase": "phase_1_curation",
+  "phases": [
+    "phase_1_curation",
+    "phase_2_drops"
+  ],
+  "default_mode": "vault",
+  "timezone": "America/Chicago",
+  "posting_cadence": {
+    "posts_per_week": 4,
+    "preferred_days": [
+      "Mon",
+      "Wed",
+      "Fri",
+      "Sun"
+    ],
+    "preferred_times_local": [
+      "12:30",
+      "18:30"
+    ]
+  },
+  "hashtags": [
+    "#archive",
+    "#collector",
+    "#curated",
+    "#rotation",
+    "#smallbatch"
+  ]
+}
